@@ -1,6 +1,6 @@
-# 🚀 Flutter App Name
+# 🚀 ReaderPro
 
-A modern Flutter application built to practice and demonstrate Flutter development skills, clean UI, and scalable architecture.
+A modern Flutter Reading application built to practice and demonstrate Flutter development skills, clean UI, and scalable architecture.
 
 ---
 
@@ -20,8 +20,8 @@ A modern Flutter application built to practice and demonstrate Flutter developme
   <img src="assets/screenshots/splash.png" width="250" />
   <img src="assets/screenshots/Dashboard.png" width="250" />
   <img src="assets/screenshots/onboarding.png" width="250" />
-  <img src="assets/screenshots/onboarding(1).png" width="250" />
-  <img src="assets/screenshots/reading.png" width="250" />
+  <img src="assets/screenshots/onboarding (1).png" width="250" />
+  <img src="assets/screenshots/ reading.png" width="250" />
 
 </p>
 
@@ -33,6 +33,8 @@ A modern Flutter application built to practice and demonstrate Flutter developme
 - **Dart**
 - State Management: Provider
 - REST APIs / Firebase
+- Responsive UI
+- Clean Code
 
 ---
 
