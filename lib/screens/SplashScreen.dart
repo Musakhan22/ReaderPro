@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:reader_pro_app/constants/colors.dart';
 
 class Splashscreen extends StatefulWidget {
   const Splashscreen({super.key});
@@ -10,6 +11,9 @@ class Splashscreen extends StatefulWidget {
 class _SplashscreenState extends State<Splashscreen> {
   @override
   Widget build(BuildContext context) {
-    return const Scaffold();
+    return Scaffold(
+      backgroundColor: AppColors.backgroundColor,
+      body: Column(children: []),
+    );
   }
 }

@@ -17,10 +17,9 @@ A modern Flutter Reading application built to practice and demonstrate Flutter d
 ## 📸 Screenshots
 
 <p float="left">
-  <img src="assets/screenshots/splash.png" width="250" />
-  <img src="assets/screenshots/Dashboard.png" width="250" />
-  <img src="assets/screenshots/onboarding.png" width="250" />
   <img src="assets/screenshots/onboarding (1).png" width="250" />
+  <img src="assets/screenshots/onboarding.png" width="250" />
+  <img src="assets/screenshots/Dashboard.png" width="250" />
   <img src="assets/screenshots/ reading.png" width="250" />
 
 </p>
